@@ -1,0 +1,88 @@
+.rectangle {
+    
+    width: 700px;
+    height: 850px;
+    border: 5px solid #f20f1e;
+    background-color: rgba(42, 41, 41, 0.95);
+}
+
+.rectangle-zee {
+    
+    width: 700px;
+    height: 1340px;
+    background-color: rgba(42, 41, 41, 0.95);
+}
+.rectangle-one {
+    
+    width: 1200px;
+    height: 550px;
+    background-color: rgba(42, 41, 41, 0.95);
+}
+
+.rectangle-two {
+    display: flex;
+    row-gap: 20px;
+    width: 700px;
+    height: 650px;
+    background-color: rgba(42, 41, 41, 0.95);
+}
+
+.rectangle-three {
+    margin-right: 840px;
+    width: 700px;
+    height: 550px;
+    background-color: rgba(42, 41, 41, 0.95);
+}
+
+.rectangle-four {
+    
+    width: 700px;
+    height: 600px;
+    background-color: rgba(42, 41, 41, 0.95);
+}
+
+.rectangle-five {
+    
+    width: 700px;
+    height: 900px;
+    background-color: rgba(42, 41, 41, 0.95);
+}
+
+.rectangle-six {
+   margin-left: 840px;
+    width: 700px;
+    height: 360px;
+    background-color: rgba(42, 41, 41, 0.95);
+}
+
+.rectangle-seven {
+    
+    width: 1400px;
+    height: 360px;
+    background-color: rgba(42, 41, 41, 0.95);
+}
+
+.container { 
+    display: flex;
+    justify-content: flex-start;
+    align-items:flex-start;
+    align-content: space-evenly;
+    height: 100vh;
+    column-gap: 40px;
+    row-gap: 20px;
+    border: 5px solid #13d182;
+    flex-wrap: wrap;
+    /*
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin: 10px;
+    padding: 10px;
+   
+    grid-template-columns: 1fr 1fr 1fr;
+ /*   background-color: aqua; */
+}
+
+.rectangle, .rectangle-one-seven {
+    
+    
+}
